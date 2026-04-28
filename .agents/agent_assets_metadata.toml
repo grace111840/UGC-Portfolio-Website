@@ -60,3 +60,9 @@ id = "jvdXkmY5_GMQH8Yrhf2ov"
 uri = "file://artifacts/portfolio/src/assets/images/avatar-3.png"
 type = "image"
 title = "Avatar fashion director"
+
+[[generated]]
+id = "-SI8c8EAPKG4ToNzOO2FV"
+uri = "file://artifacts/portfolio/src/assets/images/mide-portrait.png"
+type = "image"
+title = "Professional portrait of female creator"

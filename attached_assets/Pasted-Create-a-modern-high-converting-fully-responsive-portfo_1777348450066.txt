@@ -1,0 +1,273 @@
+Create a modern, high-converting, fully responsive portfolio website for a web developer and AI video content creator.
+
+Brand Name: Mide Creative Designs (this should be clearly visible in the navbar and throughout the website as the main brand identity)
+
+Brand Style:
+
+Primary colors: Navy blue (#0A1F44) and Sky blue (#38BDF8)
+
+Secondary: White (#FFFFFF) and light grey
+
+Use smooth gradients (navy → sky blue), soft shadows, rounded UI elements
+
+Design should feel premium, clean, and slightly futuristic (avoid excessive white)
+
+
+Typography:
+
+Bold, elegant heading font
+
+Clean sans-serif body font
+
+Clear visual hierarchy and readability
+
+
+MOBILE RESPONSIVENESS (VERY IMPORTANT):
+
+Use mobile-first design approach
+
+Fully responsive across mobile, tablet, and desktop
+
+Use Flexbox or CSS Grid
+
+Ensure:
+
+Text is readable without zoom
+
+Buttons are large and touch-friendly
+
+Images scale properly (no stretching or overflow)
+
+
+Navigation must collapse into a hamburger menu on mobile
+
+Maintain proper spacing and alignment across all screen sizes
+
+
+Website Sections:
+
+1. Navigation Bar:
+
+
+
+Sticky navbar
+
+Display brand name: Mide Creative Designs
+
+Links: About, Services, Portfolio, Testimonials, Pricing, Contact
+
+Highlight “Work With Me” button in sky blue
+
+Mobile: hamburger menu with smooth toggle
+
+
+2. Hero Section:
+
+
+
+Headline: “Turning Content Into Conversions”
+
+Subtext: “I create modern websites and scroll-stopping AI-powered content that helps brands grow and sell.”
+
+CTA buttons:
+
+“Work With Me”
+
+“View Portfolio”
+
+
+Mobile: stack content vertically
+
+
+3. About Section (WITH IMAGE UPLOAD + EDIT FEATURE):
+
+
+
+Circular profile image display
+
+“Edit Profile” button (admin only)
+
+Allow:
+
+Upload/change profile image
+
+Edit name and bio text
+
+
+Image must:
+
+Be responsive
+
+Not stretch or distort
+
+Have placeholder if empty
+
+
+On mobile:
+
+Image appears above text
+
+
+Save data using localStorage or backend
+
+
+4. Admin Panel (IMPORTANT):
+
+
+
+Hidden route or login access (e.g. /admin)
+
+Simple password authentication
+
+Admin can edit:
+
+Profile image and bio
+
+Services
+
+Portfolio items (with image upload)
+
+Testimonials
+
+Pricing
+
+Contact details (WhatsApp number + email)
+
+
+Changes reflect instantly on the website
+
+
+5. Services Section:
+
+
+
+Cards for:
+
+Website Design
+
+AI Video Content Creation
+
+UGC Content Creation
+
+Branding Support
+
+
+Mobile: stacked layout
+
+Desktop: grid layout
+
+
+6. Portfolio Section:
+
+
+
+Responsive grid:
+
+1 column (mobile)
+
+2–3 columns (larger screens)
+
+
+Each item:
+
+Image
+
+Title
+
+Description
+
+
+Hover animation and clickable details
+
+
+7. Testimonials Section:
+
+
+
+Card layout
+
+Mobile: swipe/scroll
+
+Desktop: slider
+
+
+8. Pricing Section:
+
+
+
+Clear pricing plans
+
+Mobile: stacked
+
+Highlight best plan
+
+
+9. Contact Section (HIGH PRIORITY):
+
+
+
+Display WhatsApp number clearly
+
+Add clickable WhatsApp button (opens direct chat)
+
+Display email address clearly
+
+Contact form:
+
+Name
+
+Email
+
+Message
+
+
+On submit:
+
+Send message to email (using EmailJS or backend)
+
+Show success confirmation
+
+
+
+Accessibility Requirements:
+
+High contrast colors (navy + white readable)
+
+Alt text for all images (including profile image)
+
+Touch-friendly buttons and spacing
+
+Keyboard-friendly navigation
+
+
+Editing Capability:
+
+All content editable via admin panel
+
+Clean, well-structured, and commented code
+
+No coding required to update content
+
+
+Extra Features:
+
+Smooth scrolling
+
+Subtle animations (fade-in, hover effects)
+
+Fast loading performance (optimize images)
+
+Optional social media links
+
+
+Technical Suggestions:
+
+Use React or HTML/CSS/JavaScript
+
+Use Flexbox/Grid for layout
+
+Use localStorage or Firebase to store edits
+
+Use EmailJS for contact form functionality
+
+Optimize for performance and mobile responsiveness ( which is most important)

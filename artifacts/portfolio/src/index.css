@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@300;400;500;600;700;800&display=swap');
 
 @import "tailwindcss";
 @import "tw-animate-css";
@@ -47,65 +47,65 @@
 }
 
 :root {
-  /* Soft lavender and gold palette */
-  --background: 263 30% 98%; /* Very light lavender tint */
-  --foreground: 263 30% 15%; /* Deep muted purple/charcoal */
+  /* Navy and Sky Blue Premium Palette */
+  --background: 0 0% 100%;
+  --foreground: 218 74% 15%; /* Navy */
 
   --card: 0 0% 100%;
-  --card-foreground: 263 30% 15%;
-  --card-border: 263 40% 92%;
+  --card-foreground: 218 74% 15%;
+  --card-border: 210 40% 96%;
 
   --popover: 0 0% 100%;
-  --popover-foreground: 263 30% 15%;
-  --popover-border: 263 40% 92%;
+  --popover-foreground: 218 74% 15%;
+  --popover-border: 210 40% 96%;
 
-  --primary: 46 65% 52%; /* Warm Gold #D4AF37 */
+  --primary: 218 74% 15%; /* Navy #0A1F44 */
   --primary-foreground: 0 0% 100%;
 
-  --secondary: 263 100% 92%; /* Light Lavender #E6D6FF */
-  --secondary-foreground: 263 40% 25%;
+  --secondary: 210 40% 96%; /* Light grey #F1F5F9 */
+  --secondary-foreground: 218 74% 15%;
 
-  --muted: 263 20% 95%;
-  --muted-foreground: 263 15% 40%;
+  --muted: 210 40% 96%;
+  --muted-foreground: 215 16% 47%;
 
-  --accent: 263 100% 92%;
-  --accent-foreground: 263 40% 25%;
+  --accent: 198 93% 60%; /* Sky Blue #38BDF8 */
+  --accent-foreground: 0 0% 100%;
 
   --destructive: 0 84.2% 60.2%;
   --destructive-foreground: 0 0% 98%;
 
-  --border: 263 30% 90%;
-  --input: 263 30% 90%;
-  --ring: 46 65% 52%; /* Gold */
+  --border: 210 40% 96%;
+  --input: 210 40% 96%;
+  --ring: 198 93% 60%;
 
-  --app-font-sans: 'Poppins', sans-serif;
-  --app-font-serif: 'Playfair Display', serif;
+  --app-font-sans: 'Inter', sans-serif;
+  --app-font-serif: 'Manrope', sans-serif;
   --app-font-mono: Menlo, monospace;
   
   --radius: 1rem;
 }
 
 .dark {
-  /* Site is designed light, but we set matching dark tokens just in case */
-  --background: 263 30% 98%;
-  --foreground: 263 30% 15%;
+  /* Matching dark tokens just in case, but design is primarily light */
+  --background: 0 0% 100%;
+  --foreground: 218 74% 15%;
   --card: 0 0% 100%;
-  --card-foreground: 263 30% 15%;
-  --card-border: 263 40% 92%;
+  --card-foreground: 218 74% 15%;
+  --card-border: 210 40% 96%;
   --popover: 0 0% 100%;
-  --popover-foreground: 263 30% 15%;
-  --popover-border: 263 40% 92%;
-  --primary: 46 65% 52%;
+  --popover-foreground: 218 74% 15%;
+  --popover-border: 210 40% 96%;
+  --primary: 218 74% 15%;
   --primary-foreground: 0 0% 100%;
-  --secondary: 263 100% 92%;
-  --secondary-foreground: 263 40% 25%;
-  --muted: 263 20% 95%;
-  --muted-foreground: 263 15% 40%;
-  --accent: 263 100% 92%;
-  --accent-foreground: 263 40% 25%;
-  --border: 263 30% 90%;
-  --input: 263 30% 90%;
-  --ring: 46 65% 52%;
+  --secondary: 210 40% 96%;
+  --secondary-foreground: 218 74% 15%;
+  --muted: 210 40% 96%;
+  --muted-foreground: 215 16% 47%;
+  --accent: 198 93% 60%;
+  --accent-foreground: 0 0% 100%;
+  --border: 210 40% 96%;
+  --input: 210 40% 96%;
+  --ring: 198 93% 60%;
 }
 
 @layer base {
@@ -115,6 +115,7 @@
 
   html {
     scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
   }
 
   body {
