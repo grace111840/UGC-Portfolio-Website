@@ -1,0 +1,62 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "-0MJxAZwR83cByuMbvQE8"
+uri = "file://artifacts/portfolio/src/assets/images/portrait.png"
+type = "image"
+title = "Portrait of woman creator"
+
+[[generated]]
+id = "Uz7ITBdcZEFVCSe0lHJxv"
+uri = "file://artifacts/portfolio/src/assets/images/portfolio-1.png"
+type = "image"
+title = "Skincare product shot"
+
+[[generated]]
+id = "TaEVXdHnqStuh_y8wOaxh"
+uri = "file://artifacts/portfolio/src/assets/images/portfolio-2.png"
+type = "image"
+title = "Website mockup on laptop"
+
+[[generated]]
+id = "n0EvK5amNhMrNtj0VQwSI"
+uri = "file://artifacts/portfolio/src/assets/images/portfolio-3.png"
+type = "image"
+title = "Cinematic coffee pour"
+
+[[generated]]
+id = "TI38wTJbV3Gb63tteeHOV"
+uri = "file://artifacts/portfolio/src/assets/images/portfolio-4.png"
+type = "image"
+title = "Fashion editorial shot"
+
+[[generated]]
+id = "lH6Lyg8BCPc-toBP2Mg7h"
+uri = "file://artifacts/portfolio/src/assets/images/portfolio-5.png"
+type = "image"
+title = "Tech workspace"
+
+[[generated]]
+id = "lr7Dgo1dn52QKjGUrIogH"
+uri = "file://artifacts/portfolio/src/assets/images/portfolio-6.png"
+type = "image"
+title = "Luxury perfume photography"
+
+[[generated]]
+id = "Kc3a5n710AzAivPTBdVSF"
+uri = "file://artifacts/portfolio/src/assets/images/avatar-1.png"
+type = "image"
+title = "Avatar skincare founder"
+
+[[generated]]
+id = "dYy6mtDN0NfN2tItwftvn"
+uri = "file://artifacts/portfolio/src/assets/images/avatar-2.png"
+type = "image"
+title = "Avatar coffee roaster owner"
+
+[[generated]]
+id = "jvdXkmY5_GMQH8Yrhf2ov"
+uri = "file://artifacts/portfolio/src/assets/images/avatar-3.png"
+type = "image"
+title = "Avatar fashion director"

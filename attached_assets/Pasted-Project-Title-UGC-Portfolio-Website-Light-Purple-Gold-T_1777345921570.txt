@@ -1,0 +1,183 @@
+Project Title: UGC Portfolio Website (Light Purple & Gold Theme)
+
+Prompt:
+
+Create a modern, mobile-responsive UGC (User Generated Content) portfolio website for a web developer and AI video expert. The design should feel elegant, feminine, premium, and visually attractive using a light purple and gold color scheme.
+
+
+---
+
+✨ SECTIONS TO INCLUDE:
+
+1. Hero Section
+
+Bold headline: “Turning Content Into Conversions ✨”
+
+Subtext: “I create modern websites and scroll-stopping AI-powered content that helps brands grow and sell.”
+
+CTA Button: “Work With Me”
+
+Background: soft light purple gradient with gold accents and subtle animation
+
+
+
+---
+
+2. About Me (WITH IMAGE)
+
+Layout: Split section (image on one side, text on the other)
+
+Text: Hi, I’m a creative web developer and AI video specialist who helps brands turn ideas into visuals that actually convert.
+
+I don’t just build websites—I create digital experiences that capture attention and keep people engaged. With a strong eye for design and strategy, I combine clean web development with high-performing AI-generated video content to help brands show up confidently online.
+
+From sleek, responsive websites to scroll-stopping videos, my goal is simple:
+help your brand look good, feel real, and drive results.
+
+I understand what works in today’s fast-moving digital space, and I create content that connects with real people—not just algorithms.
+
+Image Styling:
+
+Rounded image frame
+
+Thin gold border
+
+Soft shadow
+
+Background accent (light purple glow)
+
+
+Image Caption Ideas (choose one):
+
+“The face behind the creativity ✨”
+
+“Bringing ideas to life, one project at a time.”
+
+“Your go-to for websites and content that convert.”
+
+
+
+---
+
+3. Services Section
+
+Display as elegant cards with icons:
+
+UGC Videos (TikTok/Reels)
+“Content that feels real, performs better.”
+
+AI Video Creation
+“Next-level visuals powered by AI.”
+
+Web Development
+“Modern, responsive websites that convert.”
+
+Product Photography
+“Clean visuals that sell your product.”
+
+Brand Reviews
+“Authentic content your audience trusts.”
+
+
+
+---
+
+4. Portfolio / Gallery
+
+Grid layout for images/videos
+
+Hover effect: slight zoom + gold glow
+
+Section title: “My Work Speaks”
+
+
+
+---
+
+5. Testimonials
+
+Card layout
+
+Clean and minimal
+
+Placeholder text if no real reviews yet
+
+
+
+---
+
+6. Pricing Section
+
+3 Packages:
+
+Starter
+
+Growth
+
+Premium
+
+
+Each with short benefits and a “Get Started” button
+
+
+---
+
+7. Contact Section
+
+Simple form (Name, Email, Message)
+
+CTA: “Let’s Create Something Amazing”
+
+Social media links
+
+
+
+---
+
+🎨 DESIGN STYLE:
+
+Primary color: Light purple (#E6D6FF)
+
+Accent color: Gold (#D4AF37)
+
+Fonts: Playfair Display (headings) + Poppins (body)
+
+Smooth scroll animations
+
+Rounded cards + soft shadows
+
+Clean spacing, mobile-first design
+
+
+
+---
+
+💬 CATCHY LINES TO USE THROUGHOUT:
+
+“Your brand deserves to be seen.”
+
+“Content that connects, not just posts.”
+
+“From scroll to sale.”
+
+“Let your product speak through real content.”
+
+
+
+---
+
+⚡ EXTRA FEATURES:
+
+Sticky navigation bar
+
+Smooth scrolling
+
+Hover animations on buttons and cards
+
+Mobile responsiveness
+
+Fast loading optimization
+
+
+
+
