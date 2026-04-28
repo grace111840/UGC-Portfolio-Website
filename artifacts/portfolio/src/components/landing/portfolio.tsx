@@ -1,67 +1,118 @@
-import { useState } from "react";
-import { motion } from "framer-motion";
+import { useMemo, useState } from "react";
+import { motion, AnimatePresence } from "framer-motion";
 import { Dialog, DialogContent } from "@/components/ui/dialog";
 import { useSiteContent } from "@/hooks/use-site-content";
+import { cn } from "@/lib/utils";
+
+const FILTERS = ["All", "Web", "AI Video", "UGC"] as const;
+type Filter = typeof FILTERS[number];
 
 export function Portfolio() {
   const { content } = useSiteContent();
-  const [selectedItem, setSelectedItem] = useState<{src: string, alt: string} | null>(null);
+  const [filter, setFilter] = useState<Filter>("All");
+  const [selectedItem, setSelectedItem] = useState<{ src: string; alt: string } | null>(null);
+
+  const filtered = useMemo(() => {
+    if (filter === "All") return content.portfolio;
+    return content.portfolio.filter((item: any) => item.category === filter);
+  }, [content.portfolio, filter]);
 
   return (
-    <section id="portfolio" className="py-24 relative bg-background">
+    <section id="portfolio" className="py-24 relative overflow-hidden">
+      <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-accent/10 rounded-full blur-[140px] -z-10 pointer-events-none" />
+
       <div className="container mx-auto px-4 md:px-6">
-        <div className="text-center mb-16">
-          <motion.h2 
+        <div className="text-center mb-12">
+          <motion.h2
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="text-4xl md:text-5xl font-serif font-bold text-primary mb-4"
+            className="text-4xl md:text-5xl font-serif font-bold text-white mb-4"
           >
             My Work <span className="italic text-accent font-light">Speaks</span>
           </motion.h2>
-          <motion.p 
+          <motion.p
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ delay: 0.1 }}
-            className="text-muted-foreground font-light max-w-xl mx-auto"
+            className="text-white/70 font-light max-w-xl mx-auto"
           >
             From scroll to sale. A curated collection of visual storytelling.
           </motion.p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6 auto-rows-[250px] max-w-6xl mx-auto">
-          {content.portfolio.map((item, index) => (
-            <motion.div
-              key={item.id}
-              initial={{ opacity: 0, scale: 0.95 }}
-              whileInView={{ opacity: 1, scale: 1 }}
-              viewport={{ once: true, margin: "-50px" }}
-              transition={{ duration: 0.6, delay: index * 0.1, ease: "easeOut" }}
-              onClick={() => setSelectedItem(item)}
-              className={`relative overflow-hidden rounded-2xl group cursor-pointer ${item.span}`}
+        <div className="flex flex-wrap items-center justify-center gap-2 sm:gap-3 mb-12">
+          {FILTERS.map((f) => (
+            <button
+              key={f}
+              onClick={() => setFilter(f)}
+              className={cn(
+                "px-5 py-2 rounded-full text-sm font-medium transition-all duration-300 border backdrop-blur-md",
+                filter === f
+                  ? "bg-accent text-[#2D0B55] border-accent shadow-[0_0_20px_rgba(205,180,255,0.4)]"
+                  : "bg-white/5 text-white/80 border-white/10 hover:bg-white/10 hover:border-accent/40"
+              )}
             >
-              <img 
-                src={item.src} 
-                alt={item.alt}
-                className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
-              />
-              <div className="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-all duration-500 backdrop-blur-[2px] flex items-end p-6">
-                 <p className="text-white font-medium translate-y-4 group-hover:translate-y-0 transition-transform duration-500">{item.alt}</p>
-              </div>
-              <div className="absolute inset-0 shadow-[inset_0_0_50px_rgba(10,31,68,0.0)] group-hover:shadow-[inset_0_0_50px_rgba(10,31,68,0.8)] transition-shadow duration-500 rounded-2xl pointer-events-none" />
-            </motion.div>
+              {f}
+            </button>
           ))}
         </div>
+
+        <motion.div
+          layout
+          className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6 max-w-6xl mx-auto"
+        >
+          <AnimatePresence mode="popLayout">
+            {filtered.map((item: any, index: number) => (
+              <motion.div
+                key={item.id}
+                layout
+                initial={{ opacity: 0, scale: 0.9 }}
+                animate={{ opacity: 1, scale: 1 }}
+                exit={{ opacity: 0, scale: 0.9 }}
+                transition={{ duration: 0.4, delay: index * 0.05, ease: "easeOut" }}
+                onClick={() => setSelectedItem(item)}
+                className="relative aspect-[4/5] overflow-hidden rounded-2xl group cursor-pointer border border-white/10 bg-white/[0.02] backdrop-blur-sm"
+              >
+                {item.src ? (
+                  <img
+                    src={item.src}
+                    alt={item.alt}
+                    className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                  />
+                ) : (
+                  <div className="w-full h-full flex items-center justify-center text-white/30 text-sm">No image</div>
+                )}
+
+                <div className="absolute inset-0 bg-gradient-to-t from-[#2D0B55]/95 via-[#2D0B55]/40 to-transparent opacity-60 group-hover:opacity-90 transition-opacity duration-500" />
+
+                <div className="absolute top-4 left-4 px-3 py-1 rounded-full bg-accent/90 text-[#2D0B55] text-[11px] font-semibold uppercase tracking-wider backdrop-blur-sm">
+                  {item.category ?? "Web"}
+                </div>
+
+                <div className="absolute inset-x-0 bottom-0 p-5 translate-y-2 group-hover:translate-y-0 transition-transform duration-500">
+                  <p className="text-white font-medium text-sm md:text-base leading-snug">{item.alt}</p>
+                </div>
+
+                <div className="absolute inset-0 ring-1 ring-inset ring-white/0 group-hover:ring-accent/50 group-hover:shadow-[inset_0_0_40px_rgba(205,180,255,0.25)] transition-all duration-500 rounded-2xl pointer-events-none" />
+              </motion.div>
+            ))}
+          </AnimatePresence>
+        </motion.div>
+
+        {filtered.length === 0 && (
+          <p className="text-center text-white/50 mt-12 italic">No projects in this category yet.</p>
+        )}
       </div>
 
       <Dialog open={!!selectedItem} onOpenChange={(open) => !open && setSelectedItem(null)}>
         <DialogContent className="max-w-4xl bg-transparent border-none shadow-none p-0">
           {selectedItem && (
-            <div className="relative rounded-2xl overflow-hidden bg-background">
-              <img src={selectedItem.src} alt={selectedItem.alt} className="w-full max-h-[80vh] object-contain bg-secondary" />
-              <div className="p-4 bg-background border-t border-border">
-                <p className="font-medium text-center text-primary">{selectedItem.alt}</p>
+            <div className="relative rounded-2xl overflow-hidden bg-[#2D0B55] border border-accent/20">
+              <img src={selectedItem.src} alt={selectedItem.alt} className="w-full max-h-[80vh] object-contain bg-[#1a0635]" />
+              <div className="p-5 border-t border-white/10">
+                <p className="font-medium text-center text-white">{selectedItem.alt}</p>
               </div>
             </div>
           )}

@@ -7,10 +7,15 @@ import { Testimonials } from "@/components/landing/testimonials";
 import { Pricing } from "@/components/landing/pricing";
 import { Contact } from "@/components/landing/contact";
 import { Footer } from "@/components/landing/footer";
+import { FloatingWhatsApp } from "@/components/landing/floating-whatsapp";
 
 export default function Home() {
   return (
-    <div className="min-h-screen bg-background text-foreground font-sans selection:bg-primary/20 selection:text-foreground">
+    <div className="min-h-[100dvh] bg-background text-foreground font-sans selection:bg-primary/30 selection:text-white">
+      {/* Global Background Gradient */}
+      <div className="fixed inset-0 bg-gradient-to-br from-[#2D0B55] to-[#5A189A] -z-20 pointer-events-none" />
+      <div className="fixed inset-0 bg-[radial-gradient(circle_at_50%_0%,rgba(205,180,255,0.1),transparent_50%)] -z-10 pointer-events-none" />
+
       <Navbar />
       <main>
         <Hero />
@@ -22,6 +27,7 @@ export default function Home() {
         <Contact />
       </main>
       <Footer />
+      <FloatingWhatsApp />
     </div>
   );
 }

@@ -33,12 +33,12 @@ export const defaultContent = {
     }
   ],
   portfolio: [
-    { id: "1", src: "/src/assets/images/portfolio-1.png", alt: "Skincare product shot", span: "col-span-1 row-span-1" },
-    { id: "2", src: "/src/assets/images/portfolio-5.png", alt: "Tech workspace", span: "col-span-1 md:col-span-2 row-span-1" },
-    { id: "3", src: "/src/assets/images/portfolio-3.png", alt: "Cinematic coffee pour", span: "col-span-1 row-span-2" },
-    { id: "4", src: "/src/assets/images/portfolio-4.png", alt: "Fashion editorial shot", span: "col-span-1 row-span-1" },
-    { id: "5", src: "/src/assets/images/portfolio-6.png", alt: "Luxury perfume photography", span: "col-span-1 row-span-1" },
-    { id: "6", src: "/src/assets/images/portfolio-2.png", alt: "Website mockup on laptop", span: "col-span-1 md:col-span-2 row-span-1" },
+    { id: "1", src: "/src/assets/images/portfolio-1.png", alt: "Skincare product shot", span: "col-span-1 row-span-1", category: "Web" },
+    { id: "2", src: "/src/assets/images/portfolio-5.png", alt: "Tech workspace", span: "col-span-1 md:col-span-2 row-span-1", category: "Web" },
+    { id: "3", src: "/src/assets/images/portfolio-3.png", alt: "Cinematic coffee pour", span: "col-span-1 row-span-2", category: "AI Video" },
+    { id: "4", src: "/src/assets/images/portfolio-4.png", alt: "Fashion editorial shot", span: "col-span-1 row-span-1", category: "UGC" },
+    { id: "5", src: "/src/assets/images/portfolio-6.png", alt: "Luxury perfume photography", span: "col-span-1 row-span-1", category: "UGC" },
+    { id: "6", src: "/src/assets/images/portfolio-2.png", alt: "Website mockup on laptop", span: "col-span-1 md:col-span-2 row-span-1", category: "Web" },
   ],
   testimonials: [
     {
@@ -46,27 +46,30 @@ export const defaultContent = {
       quote: "The UGC content created for our launch was breathtaking. It perfectly captured our brand's elegant aesthetic and drove a 40% increase in conversions.",
       name: "Sarah Jenkins",
       brand: "Aura Skincare",
-      avatar: "/src/assets/images/avatar-1.png"
+      avatar: "/src/assets/images/avatar-1.png",
+      rating: 5
     },
     {
       id: "2",
       quote: "Working with her transformed our online presence. The website is sleek, and the AI videos brought a level of sophistication we didn't know we needed.",
       name: "Marcus Thorne",
       brand: "Lumina Roasters",
-      avatar: "/src/assets/images/avatar-2.png"
+      avatar: "/src/assets/images/avatar-2.png",
+      rating: 5
     },
     {
       id: "3",
       quote: "Her eye for detail is unmatched. The product photography and Reels she directed look like they belong in a high-end fashion magazine.",
       name: "Elena Rossi",
       brand: "Maison Archive",
-      avatar: "/src/assets/images/avatar-3.png"
+      avatar: "/src/assets/images/avatar-3.png",
+      rating: 5
     }
   ],
   pricing: [
     {
       id: "1",
-      name: "Starter",
+      name: "Basic",
       price: "$1,500",
       description: "Perfect for brands needing a quick visual refresh.",
       features: [
@@ -79,7 +82,7 @@ export const defaultContent = {
     },
     {
       id: "2",
-      name: "Growth",
+      name: "Standard",
       price: "$3,500",
       description: "Comprehensive package for serious brands.",
       features: [
@@ -107,8 +110,9 @@ export const defaultContent = {
     }
   ],
   contact: {
-    whatsapp: "+234 800 000 0000",
-    email: "hello@midecreativedesigns.com"
+    whatsapp: "2347054122021",
+    whatsappDisplay: "+234 705 412 2021",
+    email: "midecreativedesigns@gmail.com"
   },
   social: {
     instagram: "#",

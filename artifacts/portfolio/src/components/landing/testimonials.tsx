@@ -1,41 +1,49 @@
 import { motion } from "framer-motion";
-import { Quote } from "lucide-react";
-import { Card, CardContent } from "@/components/ui/card";
-import useEmblaCarousel from 'embla-carousel-react';
+import { Quote, Star } from "lucide-react";
+import useEmblaCarousel from "embla-carousel-react";
 import { useSiteContent } from "@/hooks/use-site-content";
 
 export function Testimonials() {
   const { content } = useSiteContent();
-  const [emblaRef] = useEmblaCarousel({ align: 'start', loop: false, breakpoints: { '(min-width: 768px)': { active: false } } });
+  const [emblaRef] = useEmblaCarousel({ align: "start", loop: false, breakpoints: { "(min-width: 768px)": { active: false } } });
 
   return (
-    <section id="testimonials" className="py-24 bg-secondary/50 relative overflow-hidden">
-      <div className="absolute top-0 right-0 w-64 h-64 bg-accent/5 rounded-full blur-3xl" />
-      
+    <section id="testimonials" className="py-24 relative overflow-hidden">
+      <div className="absolute top-1/2 -right-32 w-96 h-96 bg-accent/10 rounded-full blur-[120px] -z-10 pointer-events-none" />
+
       <div className="container mx-auto px-4 md:px-6 relative z-10">
         <div className="text-center mb-16">
-          <motion.h2 
+          <motion.h2
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="text-4xl md:text-5xl font-serif font-bold text-primary mb-4"
+            className="text-4xl md:text-5xl font-serif font-bold text-white mb-4"
           >
             Client <span className="italic text-accent font-light">Stories</span>
           </motion.h2>
+          <motion.p
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ delay: 0.1 }}
+            className="text-white/70 font-light max-w-xl mx-auto"
+          >
+            Real words from brands who trusted the process.
+          </motion.p>
         </div>
 
-        <div className="md:hidden overflow-hidden" ref={emblaRef}>
+        <div className="md:hidden overflow-hidden -mx-4 px-4" ref={emblaRef}>
           <div className="flex gap-4">
-             {content.testimonials.map((t, i) => (
-                <div key={t.id} className="flex-[0_0_85%] min-w-0">
-                  <TestimonialCard t={t} i={i} />
-                </div>
-             ))}
+            {content.testimonials.map((t: any, i: number) => (
+              <div key={t.id} className="flex-[0_0_88%] min-w-0">
+                <TestimonialCard t={t} i={i} />
+              </div>
+            ))}
           </div>
         </div>
 
-        <div className="hidden md:grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
-          {content.testimonials.map((t, i) => (
+        <div className="hidden md:grid grid-cols-1 md:grid-cols-3 gap-6 max-w-6xl mx-auto">
+          {content.testimonials.map((t: any, i: number) => (
             <TestimonialCard key={t.id} t={t} i={i} />
           ))}
         </div>
@@ -44,7 +52,25 @@ export function Testimonials() {
   );
 }
 
-function TestimonialCard({ t, i }: { t: any, i: number }) {
+function StarRating({ rating }: { rating: number }) {
+  const safe = Math.max(0, Math.min(5, rating ?? 5));
+  return (
+    <div className="flex items-center gap-1">
+      {[0, 1, 2, 3, 4].map((i) => (
+        <Star
+          key={i}
+          className={
+            i < safe
+              ? "w-4 h-4 fill-accent text-accent"
+              : "w-4 h-4 text-accent/30"
+          }
+        />
+      ))}
+    </div>
+  );
+}
+
+function TestimonialCard({ t, i }: { t: any; i: number }) {
   return (
     <motion.div
       initial={{ opacity: 0, y: 30 }}
@@ -53,25 +79,36 @@ function TestimonialCard({ t, i }: { t: any, i: number }) {
       transition={{ duration: 0.6, delay: i * 0.15, ease: "easeOut" }}
       className="h-full"
     >
-      <Card className="h-full bg-background border-border relative overflow-hidden group hover:border-accent/30 transition-colors duration-500 rounded-2xl shadow-sm">
-        <CardContent className="p-8 flex flex-col h-full">
-          <Quote className="w-10 h-10 text-accent/20 mb-6 group-hover:text-accent/40 transition-colors duration-500" />
-          <p className="text-muted-foreground font-light leading-relaxed mb-8 italic flex-1">
-            "{t.quote}"
-          </p>
-          <div className="flex items-center gap-4 mt-auto border-t border-border/50 pt-6">
-            <img 
-              src={t.avatar} 
+      <div className="h-full rounded-2xl border border-white/10 bg-white/[0.04] backdrop-blur-md p-7 md:p-8 flex flex-col relative overflow-hidden group hover:border-accent/40 hover:bg-white/[0.06] transition-all duration-500 shadow-[0_10px_40px_-15px_rgba(0,0,0,0.4)]">
+        <div className="absolute -top-10 -right-10 w-40 h-40 bg-accent/5 rounded-full blur-3xl group-hover:bg-accent/10 transition-colors duration-500" />
+
+        <div className="flex items-center justify-between mb-6 relative">
+          <Quote className="w-9 h-9 text-accent/40 group-hover:text-accent/70 transition-colors duration-500" />
+          <StarRating rating={t.rating ?? 5} />
+        </div>
+
+        <p className="text-white/85 font-light leading-relaxed mb-8 italic flex-1 relative">
+          "{t.quote}"
+        </p>
+
+        <div className="flex items-center gap-4 mt-auto border-t border-white/10 pt-5 relative">
+          {t.avatar ? (
+            <img
+              src={t.avatar}
               alt={t.name}
-              className="w-12 h-12 rounded-full object-cover border-2 border-background ring-2 ring-accent/20"
+              className="w-12 h-12 rounded-full object-cover ring-2 ring-accent/40"
             />
-            <div>
-              <h4 className="font-serif font-semibold text-primary text-sm">{t.name}</h4>
-              <p className="text-xs text-accent font-medium tracking-wide uppercase mt-0.5">{t.brand}</p>
+          ) : (
+            <div className="w-12 h-12 rounded-full bg-accent/20 ring-2 ring-accent/40 flex items-center justify-center text-accent font-semibold">
+              {t.name?.[0] ?? "?"}
             </div>
+          )}
+          <div>
+            <h4 className="font-serif font-semibold text-white text-sm">{t.name}</h4>
+            <p className="text-xs text-accent font-medium tracking-wide uppercase mt-0.5">{t.brand}</p>
           </div>
-        </CardContent>
-      </Card>
+        </div>
+      </div>
     </motion.div>
   );
 }

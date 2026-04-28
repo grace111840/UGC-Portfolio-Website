@@ -292,7 +292,7 @@ function PortfolioEditor() {
   };
 
   const addItem = () => {
-    setPortfolio([...portfolio, { id: Date.now().toString(), src: "", alt: "New item", span: "col-span-1 row-span-1" }]);
+    setPortfolio([...portfolio, { id: Date.now().toString(), src: "", alt: "New item", span: "col-span-1 row-span-1", category: "Web" }]);
   };
 
   const removeItem = (index: number) => {
@@ -300,6 +300,8 @@ function PortfolioEditor() {
     newPortfolio.splice(index, 1);
     setPortfolio(newPortfolio);
   };
+
+  const CATEGORIES = ["Web", "AI Video", "UGC"];
 
   return (
     <Card>
@@ -344,6 +346,22 @@ function PortfolioEditor() {
                 />
               </div>
               <div className="space-y-2">
+                <Label>Category</Label>
+                <select
+                  value={item.category ?? "Web"}
+                  onChange={(e) => {
+                    const newPortfolio = [...portfolio];
+                    newPortfolio[index].category = e.target.value;
+                    setPortfolio(newPortfolio);
+                  }}
+                  className="flex h-10 w-full rounded-md border border-border bg-background px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-ring"
+                >
+                  {CATEGORIES.map((c) => (
+                    <option key={c} value={c}>{c}</option>
+                  ))}
+                </select>
+              </div>
+              <div className="space-y-2">
                 <Label>Grid Span (Tailwind classes)</Label>
                 <Input 
                   value={item.span} 
@@ -376,7 +394,7 @@ function TestimonialsEditor() {
   };
 
   const addItem = () => {
-    setTestimonials([...testimonials, { id: Date.now().toString(), quote: "", name: "", brand: "", avatar: "" }]);
+    setTestimonials([...testimonials, { id: Date.now().toString(), quote: "", name: "", brand: "", avatar: "", rating: 5 }]);
   };
 
   const removeItem = (index: number) => {
@@ -448,6 +466,21 @@ function TestimonialsEditor() {
                       newT[index].brand = e.target.value;
                       setTestimonials(newT);
                     }} 
+                  />
+                </div>
+                <div className="space-y-2 md:col-span-2">
+                  <Label>Rating (1-5 stars)</Label>
+                  <Input
+                    type="number"
+                    min={1}
+                    max={5}
+                    value={t.rating ?? 5}
+                    onChange={(e) => {
+                      const newT = [...testimonials];
+                      const n = parseInt(e.target.value, 10);
+                      newT[index].rating = isNaN(n) ? 5 : Math.max(1, Math.min(5, n));
+                      setTestimonials(newT);
+                    }}
                   />
                 </div>
                 <div className="space-y-2 md:col-span-2 flex items-center gap-4">
