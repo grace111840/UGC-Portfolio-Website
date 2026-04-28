@@ -50,7 +50,7 @@ export function Portfolio() {
               className={cn(
                 "px-5 py-2 rounded-full text-sm font-medium transition-all duration-300 border backdrop-blur-md",
                 filter === f
-                  ? "bg-accent text-[#2D0B55] border-accent shadow-[0_0_20px_rgba(205,180,255,0.4)]"
+                  ? "bg-accent text-[#0D2818] border-accent shadow-[0_0_20px_rgba(229,196,155,0.4)]"
                   : "bg-white/5 text-white/80 border-white/10 hover:bg-white/10 hover:border-accent/40"
               )}
             >
@@ -85,9 +85,9 @@ export function Portfolio() {
                   <div className="w-full h-full flex items-center justify-center text-white/30 text-sm">No image</div>
                 )}
 
-                <div className="absolute inset-0 bg-gradient-to-t from-[#2D0B55]/95 via-[#2D0B55]/40 to-transparent opacity-60 group-hover:opacity-90 transition-opacity duration-500" />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#0D2818]/95 via-[#0D2818]/40 to-transparent opacity-60 group-hover:opacity-90 transition-opacity duration-500" />
 
-                <div className="absolute top-4 left-4 px-3 py-1 rounded-full bg-accent/90 text-[#2D0B55] text-[11px] font-semibold uppercase tracking-wider backdrop-blur-sm">
+                <div className="absolute top-4 left-4 px-3 py-1 rounded-full bg-accent/90 text-[#0D2818] text-[11px] font-semibold uppercase tracking-wider backdrop-blur-sm">
                   {item.category ?? "Web"}
                 </div>
 
@@ -95,7 +95,7 @@ export function Portfolio() {
                   <p className="text-white font-medium text-sm md:text-base leading-snug">{item.alt}</p>
                 </div>
 
-                <div className="absolute inset-0 ring-1 ring-inset ring-white/0 group-hover:ring-accent/50 group-hover:shadow-[inset_0_0_40px_rgba(205,180,255,0.25)] transition-all duration-500 rounded-2xl pointer-events-none" />
+                <div className="absolute inset-0 ring-1 ring-inset ring-white/0 group-hover:ring-accent/50 group-hover:shadow-[inset_0_0_40px_rgba(229,196,155,0.25)] transition-all duration-500 rounded-2xl pointer-events-none" />
               </motion.div>
             ))}
           </AnimatePresence>
@@ -109,7 +109,7 @@ export function Portfolio() {
       <Dialog open={!!selectedItem} onOpenChange={(open) => !open && setSelectedItem(null)}>
         <DialogContent className="max-w-4xl bg-transparent border-none shadow-none p-0">
           {selectedItem && (
-            <div className="relative rounded-2xl overflow-hidden bg-[#2D0B55] border border-accent/20">
+            <div className="relative rounded-2xl overflow-hidden bg-[#0D2818] border border-accent/20">
               <img src={selectedItem.src} alt={selectedItem.alt} className="w-full max-h-[80vh] object-contain bg-[#1a0635]" />
               <div className="p-5 border-t border-white/10">
                 <p className="font-medium text-center text-white">{selectedItem.alt}</p>

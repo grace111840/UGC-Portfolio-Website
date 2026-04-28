@@ -30,7 +30,7 @@ export function About() {
                 alt={`Portrait of ${content.profile.name}`}
                 className="w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-105"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#2D0B55]/60 via-transparent to-transparent" />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#0D2818]/60 via-transparent to-transparent" />
               <div className="absolute inset-0 ring-1 ring-inset ring-accent/20 rounded-3xl pointer-events-none" />
             </motion.div>
 

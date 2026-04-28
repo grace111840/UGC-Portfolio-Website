@@ -18,12 +18,23 @@ interface SiteContentContextType {
 
 const SiteContentContext = createContext<SiteContentContextType | undefined>(undefined);
 
+const CONTENT_VERSION = "2";
+const VERSION_KEY = "mide_site_content_version";
+const CONTENT_KEY = "mide_site_content";
+
 export function SiteContentProvider({ children }: { children: ReactNode }) {
   const [content, setContentState] = useState<SiteContent>(defaultContent);
   const [isLoaded, setIsLoaded] = useState(false);
 
   useEffect(() => {
-    const saved = localStorage.getItem("mide_site_content");
+    const savedVersion = localStorage.getItem(VERSION_KEY);
+    if (savedVersion !== CONTENT_VERSION) {
+      localStorage.removeItem(CONTENT_KEY);
+      localStorage.setItem(VERSION_KEY, CONTENT_VERSION);
+      setIsLoaded(true);
+      return;
+    }
+    const saved = localStorage.getItem(CONTENT_KEY);
     if (saved) {
       try {
         setContentState(JSON.parse(saved));

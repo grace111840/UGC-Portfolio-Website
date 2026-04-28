@@ -112,7 +112,7 @@ export const defaultContent = {
   contact: {
     whatsapp: "2347054122021",
     whatsappDisplay: "+234 705 412 2021",
-    email: "midecreativedesigns@gmail.com"
+    email: "midecreativedesigns34@gmail.com"
   },
   social: {
     instagram: "#",

@@ -47,36 +47,36 @@
 }
 
 :root {
-  /* Premium Dark Purple Aesthetic */
-  --background: 267 77% 19%; /* #2D0B55 */
+  /* Premium Deep Emerald + Champagne Gold Aesthetic */
+  --background: 150 50% 10%; /* #0D2818 */
   --foreground: 0 0% 100%; /* #FFFFFF */
 
-  --card: 270 73% 35%; /* #5A189A */
+  --card: 155 43% 18%; /* #1A4332 */
   --card-foreground: 0 0% 100%;
-  --card-border: 260 100% 85%; /* #CDB4FF */
+  --card-border: 33 60% 75%; /* #E5C49B */
 
-  --popover: 267 77% 19%;
+  --popover: 150 50% 10%;
   --popover-foreground: 0 0% 100%;
-  --popover-border: 260 100% 85%;
+  --popover-border: 33 60% 75%;
 
-  --primary: 260 100% 85%; /* Soft lavender */
-  --primary-foreground: 267 77% 19%;
+  --primary: 33 60% 75%; /* Warm champagne gold */
+  --primary-foreground: 150 50% 10%;
 
-  --secondary: 270 73% 35%; /* Rich violet */
+  --secondary: 155 43% 18%; /* Forest green */
   --secondary-foreground: 0 0% 100%;
 
-  --muted: 270 73% 35%;
-  --muted-foreground: 254 36% 92%; /* Soft gray */
+  --muted: 155 43% 18%;
+  --muted-foreground: 40 25% 88%; /* Warm soft cream */
 
-  --accent: 260 100% 85%; /* Soft lavender */
-  --accent-foreground: 267 77% 19%;
+  --accent: 33 60% 75%; /* Warm champagne gold */
+  --accent-foreground: 150 50% 10%;
 
   --destructive: 0 84.2% 60.2%;
   --destructive-foreground: 0 0% 98%;
 
-  --border: 260 100% 85%; /* Lavender for borders */
-  --input: 270 73% 35%;
-  --ring: 260 100% 85%;
+  --border: 33 60% 75%; /* Champagne for borders */
+  --input: 155 43% 18%;
+  --ring: 33 60% 75%;
 
   --app-font-sans: 'Inter', sans-serif;
   --app-font-serif: 'Manrope', sans-serif;
@@ -86,25 +86,25 @@
 }
 
 .dark {
-  --background: 267 77% 19%;
+  --background: 150 50% 10%;
   --foreground: 0 0% 100%;
-  --card: 270 73% 35%;
+  --card: 155 43% 18%;
   --card-foreground: 0 0% 100%;
-  --card-border: 260 100% 85%;
-  --popover: 267 77% 19%;
+  --card-border: 33 60% 75%;
+  --popover: 150 50% 10%;
   --popover-foreground: 0 0% 100%;
-  --popover-border: 260 100% 85%;
-  --primary: 260 100% 85%;
-  --primary-foreground: 267 77% 19%;
-  --secondary: 270 73% 35%;
+  --popover-border: 33 60% 75%;
+  --primary: 33 60% 75%;
+  --primary-foreground: 150 50% 10%;
+  --secondary: 155 43% 18%;
   --secondary-foreground: 0 0% 100%;
-  --muted: 270 73% 35%;
-  --muted-foreground: 254 36% 92%;
-  --accent: 260 100% 85%;
-  --accent-foreground: 267 77% 19%;
-  --border: 260 100% 85%;
-  --input: 270 73% 35%;
-  --ring: 260 100% 85%;
+  --muted: 155 43% 18%;
+  --muted-foreground: 40 25% 88%;
+  --accent: 33 60% 75%;
+  --accent-foreground: 150 50% 10%;
+  --border: 33 60% 75%;
+  --input: 155 43% 18%;
+  --ring: 33 60% 75%;
 }
 
 @layer base {

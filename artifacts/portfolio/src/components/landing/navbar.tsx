@@ -38,7 +38,7 @@ export function Navbar() {
       className={cn(
         "fixed top-0 left-0 right-0 z-50 transition-all duration-300",
         isScrolled
-          ? "bg-[#2D0B55]/70 backdrop-blur-md border-b border-primary/20 shadow-[0_4px_30px_rgba(205,180,255,0.05)] py-4"
+          ? "bg-[#0D2818]/70 backdrop-blur-md border-b border-primary/20 shadow-[0_4px_30px_rgba(229,196,155,0.06)] py-4"
           : "bg-transparent py-6"
       )}
     >
@@ -65,7 +65,7 @@ export function Navbar() {
           ))}
           <Button 
             onClick={() => scrollTo("#contact")}
-            className="bg-primary hover:bg-primary/90 text-primary-foreground font-medium transition-all duration-300 shadow-[0_0_15px_rgba(205,180,255,0.3)] hover:shadow-[0_0_25px_rgba(205,180,255,0.5)] hover:scale-[1.02] rounded-full px-6"
+            className="bg-primary hover:bg-primary/90 text-primary-foreground font-medium transition-all duration-300 shadow-[0_0_15px_rgba(229,196,155,0.3)] hover:shadow-[0_0_25px_rgba(229,196,155,0.5)] hover:scale-[1.02] rounded-full px-6"
           >
             Work With Me
           </Button>
@@ -82,7 +82,7 @@ export function Navbar() {
 
       {/* Mobile Menu Drawer */}
       {isMobileMenuOpen && (
-        <div className="md:hidden fixed inset-0 top-[72px] bg-gradient-to-b from-[#2D0B55] to-[#5A189A] backdrop-blur-xl z-40 flex flex-col pt-12 px-6 gap-8 h-[100dvh]">
+        <div className="md:hidden fixed inset-0 top-[72px] bg-gradient-to-b from-[#0D2818] to-[#1A4332] backdrop-blur-xl z-40 flex flex-col pt-12 px-6 gap-8 h-[100dvh]">
           <div className="flex flex-col gap-6">
             {navLinks.map((link) => (
               <button
@@ -97,7 +97,7 @@ export function Navbar() {
           <div className="mt-8">
             <Button 
               onClick={() => scrollTo("#contact")}
-              className="w-full bg-primary hover:bg-primary/90 text-primary-foreground font-medium rounded-full py-7 text-lg shadow-[0_0_15px_rgba(205,180,255,0.3)]"
+              className="w-full bg-primary hover:bg-primary/90 text-primary-foreground font-medium rounded-full py-7 text-lg shadow-[0_0_15px_rgba(229,196,155,0.3)]"
             >
               Work With Me
             </Button>

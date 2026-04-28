@@ -48,7 +48,7 @@ export function Contact() {
   return (
     <section id="contact" className="py-24 relative overflow-hidden border-t border-white/5">
       <div className="absolute top-0 right-0 w-[800px] h-[800px] bg-accent/15 rounded-full blur-[120px] -z-10 translate-x-1/3 -translate-y-1/3 pointer-events-none" />
-      <div className="absolute bottom-0 left-0 w-[600px] h-[600px] bg-[#5A189A]/40 rounded-full blur-[120px] -z-10 -translate-x-1/3 translate-y-1/3 pointer-events-none" />
+      <div className="absolute bottom-0 left-0 w-[600px] h-[600px] bg-[#1A4332]/40 rounded-full blur-[120px] -z-10 -translate-x-1/3 translate-y-1/3 pointer-events-none" />
 
       <div className="container mx-auto px-4 md:px-6">
         <div className="grid md:grid-cols-2 gap-12 md:gap-16 max-w-6xl mx-auto">
@@ -106,7 +106,7 @@ export function Contact() {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label={social.label}
-                  className="w-12 h-12 rounded-full border border-white/15 bg-white/[0.03] backdrop-blur-sm flex items-center justify-center text-white/80 hover:bg-accent hover:text-[#2D0B55] hover:border-accent transition-all duration-300"
+                  className="w-12 h-12 rounded-full border border-white/15 bg-white/[0.03] backdrop-blur-sm flex items-center justify-center text-white/80 hover:bg-accent hover:text-[#0D2818] hover:border-accent transition-all duration-300"
                 >
                   {social.icon}
                 </a>
@@ -166,7 +166,7 @@ export function Contact() {
                       </FormItem>
                     )}
                   />
-                  <Button type="submit" className="w-full py-6 text-md bg-accent text-[#2D0B55] hover:bg-accent/90 hover:scale-[1.01] transition-all duration-300 rounded-full shadow-[0_15px_40px_-10px_rgba(205,180,255,0.5)] font-semibold">
+                  <Button type="submit" className="w-full py-6 text-md bg-accent text-[#0D2818] hover:bg-accent/90 hover:scale-[1.01] transition-all duration-300 rounded-full shadow-[0_15px_40px_-10px_rgba(229,196,155,0.5)] font-semibold">
                     Send Inquiry
                   </Button>
                 </form>

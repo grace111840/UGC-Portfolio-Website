@@ -13,8 +13,8 @@ export default function Home() {
   return (
     <div className="min-h-[100dvh] bg-background text-foreground font-sans selection:bg-primary/30 selection:text-white">
       {/* Global Background Gradient */}
-      <div className="fixed inset-0 bg-gradient-to-br from-[#2D0B55] to-[#5A189A] -z-20 pointer-events-none" />
-      <div className="fixed inset-0 bg-[radial-gradient(circle_at_50%_0%,rgba(205,180,255,0.1),transparent_50%)] -z-10 pointer-events-none" />
+      <div className="fixed inset-0 bg-gradient-to-br from-[#0D2818] to-[#1A4332] -z-20 pointer-events-none" />
+      <div className="fixed inset-0 bg-[radial-gradient(circle_at_50%_0%,rgba(229,196,155,0.12),transparent_50%)] -z-10 pointer-events-none" />
 
       <Navbar />
       <main>
