@@ -47,36 +47,36 @@
 }
 
 :root {
-  /* Premium Deep Emerald + Champagne Gold Aesthetic */
-  --background: 150 50% 10%; /* #0D2818 */
-  --foreground: 0 0% 100%; /* #FFFFFF */
+  /* Warm Nude / Beige Premium Aesthetic */
+  --background: 31 35% 86%; /* #E8DCCF light beige */
+  --foreground: 24 28% 32%; /* #6A4E3B deep brown */
 
-  --card: 155 43% 18%; /* #1A4332 */
-  --card-foreground: 0 0% 100%;
-  --card-border: 33 60% 75%; /* #E5C49B */
+  --card: 30 50% 94%; /* Soft cream card */
+  --card-foreground: 24 28% 32%;
+  --card-border: 30 32% 66%; /* #C7A98B medium nude */
 
-  --popover: 150 50% 10%;
-  --popover-foreground: 0 0% 100%;
-  --popover-border: 33 60% 75%;
+  --popover: 30 50% 94%;
+  --popover-foreground: 24 28% 32%;
+  --popover-border: 30 32% 66%;
 
-  --primary: 33 60% 75%; /* Warm champagne gold */
-  --primary-foreground: 150 50% 10%;
+  --primary: 29 25% 62%; /* #B89C82 main warm nude */
+  --primary-foreground: 24 28% 32%; /* deep brown text on nude buttons */
 
-  --secondary: 155 43% 18%; /* Forest green */
-  --secondary-foreground: 0 0% 100%;
+  --secondary: 30 32% 66%; /* #C7A98B medium nude */
+  --secondary-foreground: 24 28% 32%;
 
-  --muted: 155 43% 18%;
-  --muted-foreground: 40 25% 88%; /* Warm soft cream */
+  --muted: 30 35% 80%;
+  --muted-foreground: 24 22% 45%; /* lighter brown */
 
-  --accent: 33 60% 75%; /* Warm champagne gold */
-  --accent-foreground: 150 50% 10%;
+  --accent: 24 28% 32%; /* #6A4E3B deep brown for emphasis */
+  --accent-foreground: 31 35% 86%; /* light beige text on dark brown */
 
   --destructive: 0 84.2% 60.2%;
   --destructive-foreground: 0 0% 98%;
 
-  --border: 33 60% 75%; /* Champagne for borders */
-  --input: 155 43% 18%;
-  --ring: 33 60% 75%;
+  --border: 30 32% 66%; /* #C7A98B borders */
+  --input: 30 50% 94%;
+  --ring: 24 28% 32%;
 
   --app-font-sans: 'Inter', sans-serif;
   --app-font-serif: 'Manrope', sans-serif;
@@ -86,25 +86,25 @@
 }
 
 .dark {
-  --background: 150 50% 10%;
-  --foreground: 0 0% 100%;
-  --card: 155 43% 18%;
-  --card-foreground: 0 0% 100%;
-  --card-border: 33 60% 75%;
-  --popover: 150 50% 10%;
-  --popover-foreground: 0 0% 100%;
-  --popover-border: 33 60% 75%;
-  --primary: 33 60% 75%;
-  --primary-foreground: 150 50% 10%;
-  --secondary: 155 43% 18%;
-  --secondary-foreground: 0 0% 100%;
-  --muted: 155 43% 18%;
-  --muted-foreground: 40 25% 88%;
-  --accent: 33 60% 75%;
-  --accent-foreground: 150 50% 10%;
-  --border: 33 60% 75%;
-  --input: 155 43% 18%;
-  --ring: 33 60% 75%;
+  --background: 31 35% 86%;
+  --foreground: 24 28% 32%;
+  --card: 30 50% 94%;
+  --card-foreground: 24 28% 32%;
+  --card-border: 30 32% 66%;
+  --popover: 30 50% 94%;
+  --popover-foreground: 24 28% 32%;
+  --popover-border: 30 32% 66%;
+  --primary: 29 25% 62%;
+  --primary-foreground: 24 28% 32%;
+  --secondary: 30 32% 66%;
+  --secondary-foreground: 24 28% 32%;
+  --muted: 30 35% 80%;
+  --muted-foreground: 24 22% 45%;
+  --accent: 24 28% 32%;
+  --accent-foreground: 31 35% 86%;
+  --border: 30 32% 66%;
+  --input: 30 50% 94%;
+  --ring: 24 28% 32%;
 }
 
 @layer base {

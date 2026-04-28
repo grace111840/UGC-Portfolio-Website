@@ -46,9 +46,9 @@ export function Contact() {
   const whatsappMsg = encodeURIComponent("Hi, I'd like to work with Mide Creative Designs!");
 
   return (
-    <section id="contact" className="py-24 relative overflow-hidden border-t border-white/5">
+    <section id="contact" className="py-24 relative overflow-hidden border-t border-[#6A4E3B]/10">
       <div className="absolute top-0 right-0 w-[800px] h-[800px] bg-accent/15 rounded-full blur-[120px] -z-10 translate-x-1/3 -translate-y-1/3 pointer-events-none" />
-      <div className="absolute bottom-0 left-0 w-[600px] h-[600px] bg-[#1A4332]/40 rounded-full blur-[120px] -z-10 -translate-x-1/3 translate-y-1/3 pointer-events-none" />
+      <div className="absolute bottom-0 left-0 w-[600px] h-[600px] bg-[#C7A98B]/40 rounded-full blur-[120px] -z-10 -translate-x-1/3 translate-y-1/3 pointer-events-none" />
 
       <div className="container mx-auto px-4 md:px-6">
         <div className="grid md:grid-cols-2 gap-12 md:gap-16 max-w-6xl mx-auto">
@@ -61,15 +61,15 @@ export function Contact() {
             className="flex flex-col justify-center"
           >
             <div className="mb-8">
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/5 border border-white/10 mb-6">
+              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/50 border border-[#6A4E3B]/15 mb-6">
                 <Sparkles className="w-3 h-3 text-accent" />
-                <span className="text-xs font-medium uppercase tracking-widest text-white/70">Connect</span>
+                <span className="text-xs font-medium uppercase tracking-widest text-[#6A4E3B]/70">Connect</span>
               </div>
-              <h2 className="text-4xl md:text-5xl font-serif font-bold mb-6 text-white">
+              <h2 className="text-4xl md:text-5xl font-serif font-bold mb-6 text-[#6A4E3B]">
                 Let's Create <br />
                 <span className="italic text-accent font-light">Something Amazing</span>
               </h2>
-              <p className="text-white/70 font-light text-lg leading-relaxed max-w-md mb-8">
+              <p className="text-[#6A4E3B]/70 font-light text-lg leading-relaxed max-w-md mb-8">
                 Whether you need a full digital revamp or scroll-stopping content, I'm here to bring your vision to life.
               </p>
 
@@ -84,9 +84,9 @@ export function Contact() {
                   <span>WhatsApp: {content.contact.whatsappDisplay}</span>
                 </a>
 
-                <div className="flex items-center gap-3 text-white/80">
+                <div className="flex items-center gap-3 text-[#6A4E3B]/80">
                   <Mail className="w-5 h-5 text-accent" />
-                  <a href={`mailto:${content.contact.email}`} className="hover:text-accent transition-colors font-medium border-b border-white/20 hover:border-accent pb-0.5">
+                  <a href={`mailto:${content.contact.email}`} className="hover:text-accent transition-colors font-medium border-b border-[#6A4E3B]/30 hover:border-accent pb-0.5">
                     {content.contact.email}
                   </a>
                 </div>
@@ -106,7 +106,7 @@ export function Contact() {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label={social.label}
-                  className="w-12 h-12 rounded-full border border-white/15 bg-white/[0.03] backdrop-blur-sm flex items-center justify-center text-white/80 hover:bg-accent hover:text-[#0D2818] hover:border-accent transition-all duration-300"
+                  className="w-12 h-12 rounded-full border border-[#6A4E3B]/15 bg-white/45 backdrop-blur-sm flex items-center justify-center text-[#6A4E3B]/80 hover:bg-accent hover:text-[#E8DCCF] hover:border-accent transition-all duration-300"
                 >
                   {social.icon}
                 </a>
@@ -120,7 +120,7 @@ export function Contact() {
             viewport={{ once: true }}
             transition={{ duration: 0.6, ease: "easeOut", delay: 0.2 }}
           >
-            <div className="bg-white/[0.05] backdrop-blur-xl border border-white/10 p-8 md:p-10 rounded-[2rem] shadow-[0_30px_80px_-20px_rgba(0,0,0,0.5)]">
+            <div className="bg-white/60 backdrop-blur-xl border border-[#6A4E3B]/15 p-8 md:p-10 rounded-[2rem] shadow-[0_30px_80px_-20px_rgba(0,0,0,0.5)]">
               <Form {...form}>
                 <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-5">
                   <FormField
@@ -128,9 +128,9 @@ export function Contact() {
                     name="name"
                     render={({ field }) => (
                       <FormItem>
-                        <FormLabel className="font-serif font-medium text-white/90">Name</FormLabel>
+                        <FormLabel className="font-serif font-medium text-[#6A4E3B]/90">Name</FormLabel>
                         <FormControl>
-                          <Input placeholder="Your name" className="bg-white/[0.04] border-white/10 text-white placeholder:text-white/40 focus-visible:ring-accent focus-visible:ring-offset-0 h-12 rounded-xl" {...field} />
+                          <Input placeholder="Your name" className="bg-white/55 border-[#6A4E3B]/15 text-[#6A4E3B] placeholder:text-[#6A4E3B]/40 focus-visible:ring-accent focus-visible:ring-offset-0 h-12 rounded-xl" {...field} />
                         </FormControl>
                         <FormMessage />
                       </FormItem>
@@ -141,9 +141,9 @@ export function Contact() {
                     name="email"
                     render={({ field }) => (
                       <FormItem>
-                        <FormLabel className="font-serif font-medium text-white/90">Email</FormLabel>
+                        <FormLabel className="font-serif font-medium text-[#6A4E3B]/90">Email</FormLabel>
                         <FormControl>
-                          <Input placeholder="you@brand.com" className="bg-white/[0.04] border-white/10 text-white placeholder:text-white/40 focus-visible:ring-accent focus-visible:ring-offset-0 h-12 rounded-xl" {...field} />
+                          <Input placeholder="you@brand.com" className="bg-white/55 border-[#6A4E3B]/15 text-[#6A4E3B] placeholder:text-[#6A4E3B]/40 focus-visible:ring-accent focus-visible:ring-offset-0 h-12 rounded-xl" {...field} />
                         </FormControl>
                         <FormMessage />
                       </FormItem>
@@ -154,11 +154,11 @@ export function Contact() {
                     name="message"
                     render={({ field }) => (
                       <FormItem>
-                        <FormLabel className="font-serif font-medium text-white/90">Message</FormLabel>
+                        <FormLabel className="font-serif font-medium text-[#6A4E3B]/90">Message</FormLabel>
                         <FormControl>
                           <Textarea
                             placeholder="Tell me about your project..."
-                            className="min-h-[140px] bg-white/[0.04] border-white/10 text-white placeholder:text-white/40 focus-visible:ring-accent focus-visible:ring-offset-0 rounded-xl resize-none"
+                            className="min-h-[140px] bg-white/55 border-[#6A4E3B]/15 text-[#6A4E3B] placeholder:text-[#6A4E3B]/40 focus-visible:ring-accent focus-visible:ring-offset-0 rounded-xl resize-none"
                             {...field}
                           />
                         </FormControl>
@@ -166,7 +166,7 @@ export function Contact() {
                       </FormItem>
                     )}
                   />
-                  <Button type="submit" className="w-full py-6 text-md bg-accent text-[#0D2818] hover:bg-accent/90 hover:scale-[1.01] transition-all duration-300 rounded-full shadow-[0_15px_40px_-10px_rgba(229,196,155,0.5)] font-semibold">
+                  <Button type="submit" className="w-full py-6 text-md bg-accent text-[#E8DCCF] hover:bg-accent/90 hover:scale-[1.01] transition-all duration-300 rounded-full shadow-[0_15px_40px_-10px_rgba(184,156,130,0.5)] font-semibold">
                     Send Inquiry
                   </Button>
                 </form>

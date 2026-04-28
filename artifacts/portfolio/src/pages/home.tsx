@@ -11,10 +11,10 @@ import { FloatingWhatsApp } from "@/components/landing/floating-whatsapp";
 
 export default function Home() {
   return (
-    <div className="min-h-[100dvh] bg-background text-foreground font-sans selection:bg-primary/30 selection:text-white">
+    <div className="min-h-[100dvh] bg-background text-foreground font-sans selection:bg-primary/30 selection:text-[#6A4E3B]">
       {/* Global Background Gradient */}
-      <div className="fixed inset-0 bg-gradient-to-br from-[#0D2818] to-[#1A4332] -z-20 pointer-events-none" />
-      <div className="fixed inset-0 bg-[radial-gradient(circle_at_50%_0%,rgba(229,196,155,0.12),transparent_50%)] -z-10 pointer-events-none" />
+      <div className="fixed inset-0 bg-gradient-to-br from-[#E8DCCF] via-[#DCCBB6] to-[#C7A98B] -z-20 pointer-events-none" />
+      <div className="fixed inset-0 bg-[radial-gradient(circle_at_50%_0%,rgba(106,78,59,0.08),transparent_50%)] -z-10 pointer-events-none" />
 
       <Navbar />
       <main>

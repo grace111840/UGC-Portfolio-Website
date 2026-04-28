@@ -38,7 +38,7 @@ export function Navbar() {
       className={cn(
         "fixed top-0 left-0 right-0 z-50 transition-all duration-300",
         isScrolled
-          ? "bg-[#0D2818]/70 backdrop-blur-md border-b border-primary/20 shadow-[0_4px_30px_rgba(229,196,155,0.06)] py-4"
+          ? "bg-[#E8DCCF]/85 backdrop-blur-md border-b border-primary/20 shadow-[0_4px_30px_rgba(184,156,130,0.06)] py-4"
           : "bg-transparent py-6"
       )}
     >
@@ -49,7 +49,7 @@ export function Navbar() {
           className="flex items-center gap-2 group cursor-pointer"
         >
           <Sparkles className="w-5 h-5 text-primary group-hover:rotate-12 transition-transform duration-300" />
-          <span className="font-serif font-bold text-xl tracking-tight text-white">{content.profile.brandName}</span>
+          <span className="font-serif font-bold text-xl tracking-tight text-[#6A4E3B]">{content.profile.brandName}</span>
         </a>
 
         {/* Desktop Nav */}
@@ -58,14 +58,14 @@ export function Navbar() {
             <button
               key={link.name}
               onClick={() => scrollTo(link.href)}
-              className="text-sm font-medium text-muted-foreground hover:text-white transition-colors duration-200"
+              className="text-sm font-medium text-muted-foreground hover:text-[#6A4E3B] transition-colors duration-200"
             >
               {link.name}
             </button>
           ))}
           <Button 
             onClick={() => scrollTo("#contact")}
-            className="bg-primary hover:bg-primary/90 text-primary-foreground font-medium transition-all duration-300 shadow-[0_0_15px_rgba(229,196,155,0.3)] hover:shadow-[0_0_25px_rgba(229,196,155,0.5)] hover:scale-[1.02] rounded-full px-6"
+            className="bg-primary hover:bg-primary/90 text-primary-foreground font-medium transition-all duration-300 shadow-[0_0_15px_rgba(184,156,130,0.3)] hover:shadow-[0_0_25px_rgba(184,156,130,0.5)] hover:scale-[1.02] rounded-full px-6"
           >
             Work With Me
           </Button>
@@ -73,7 +73,7 @@ export function Navbar() {
 
         {/* Mobile Nav Toggle */}
         <button
-          className="md:hidden text-white"
+          className="md:hidden text-[#6A4E3B]"
           onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
         >
           {isMobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
@@ -82,13 +82,13 @@ export function Navbar() {
 
       {/* Mobile Menu Drawer */}
       {isMobileMenuOpen && (
-        <div className="md:hidden fixed inset-0 top-[72px] bg-gradient-to-b from-[#0D2818] to-[#1A4332] backdrop-blur-xl z-40 flex flex-col pt-12 px-6 gap-8 h-[100dvh]">
+        <div className="md:hidden fixed inset-0 top-[72px] bg-gradient-to-b from-[#E8DCCF] to-[#C7A98B] backdrop-blur-xl z-40 flex flex-col pt-12 px-6 gap-8 h-[100dvh]">
           <div className="flex flex-col gap-6">
             {navLinks.map((link) => (
               <button
                 key={link.name}
                 onClick={() => scrollTo(link.href)}
-                className="text-left text-2xl font-serif font-medium text-white/80 hover:text-primary transition-colors"
+                className="text-left text-2xl font-serif font-medium text-[#6A4E3B]/80 hover:text-primary transition-colors"
               >
                 {link.name}
               </button>
@@ -97,7 +97,7 @@ export function Navbar() {
           <div className="mt-8">
             <Button 
               onClick={() => scrollTo("#contact")}
-              className="w-full bg-primary hover:bg-primary/90 text-primary-foreground font-medium rounded-full py-7 text-lg shadow-[0_0_15px_rgba(229,196,155,0.3)]"
+              className="w-full bg-primary hover:bg-primary/90 text-primary-foreground font-medium rounded-full py-7 text-lg shadow-[0_0_15px_rgba(184,156,130,0.3)]"
             >
               Work With Me
             </Button>

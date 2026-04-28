@@ -62,7 +62,7 @@ export function Hero() {
           <Button 
             onClick={() => scrollTo("#contact")}
             size="lg"
-            className="text-lg px-8 py-6 rounded-full bg-primary text-primary-foreground hover:bg-primary/90 transition-all duration-300 shadow-[0_4px_14px_0_rgba(10,31,68,0.39)] hover:shadow-[0_6px_20px_rgba(10,31,68,0.23)] hover:scale-105"
+            className="text-lg px-8 py-6 rounded-full bg-primary text-primary-foreground hover:bg-primary/90 transition-all duration-300 shadow-[0_4px_14px_0_rgba(106,78,59,0.39)] hover:shadow-[0_6px_20px_rgba(106,78,59,0.23)] hover:scale-105"
           >
             Work With Me
           </Button>

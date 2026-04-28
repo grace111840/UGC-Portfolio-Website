@@ -30,7 +30,7 @@ export function About() {
                 alt={`Portrait of ${content.profile.name}`}
                 className="w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-105"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#0D2818]/60 via-transparent to-transparent" />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#6A4E3B]/60 via-transparent to-transparent" />
               <div className="absolute inset-0 ring-1 ring-inset ring-accent/20 rounded-3xl pointer-events-none" />
             </motion.div>
 
@@ -46,20 +46,20 @@ export function About() {
             transition={{ duration: 0.8, ease: "easeOut", delay: 0.2 }}
             className="order-2 md:order-2 flex flex-col justify-center space-y-6"
           >
-            <div className="inline-flex items-center gap-2 self-start px-3 py-1 rounded-full bg-white/5 border border-white/10">
+            <div className="inline-flex items-center gap-2 self-start px-3 py-1 rounded-full bg-white/50 border border-[#6A4E3B]/15">
               <span className="w-1.5 h-1.5 rounded-full bg-accent" />
-              <span className="text-xs font-medium uppercase tracking-widest text-white/70">About {content.profile.name}</span>
+              <span className="text-xs font-medium uppercase tracking-widest text-[#6A4E3B]/70">About {content.profile.name}</span>
             </div>
 
-            <h2 className="text-3xl md:text-5xl font-serif font-bold text-white leading-tight">
+            <h2 className="text-3xl md:text-5xl font-serif font-bold text-[#6A4E3B] leading-tight">
               Designing <span className="italic text-accent font-light">Experiences</span> <br /> That Convert.
             </h2>
 
-            <div className="space-y-5 text-white/75 leading-relaxed font-light text-base md:text-lg whitespace-pre-line">
+            <div className="space-y-5 text-[#6A4E3B]/75 leading-relaxed font-light text-base md:text-lg whitespace-pre-line">
               {content.profile.bio}
             </div>
 
-            <div className="pt-6 border-t border-white/10">
+            <div className="pt-6 border-t border-[#6A4E3B]/15">
               <p className="font-serif italic text-lg md:text-xl text-accent">
                 "Content that connects, not just posts."
               </p>
